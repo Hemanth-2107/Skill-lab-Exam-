@@ -1,0 +1,22 @@
+[
+  {
+    "id": 0,
+    "page": 1,
+    "text": "1. About This Handbook and Working Hours\n\nNorthwind Labs is a fictional company. This sample handbook was written only for software testing.\n\n1.1 Standard working hours are 9:30 AM to 6:30 PM, Monday to Friday, with a one-hour lunch\nbreak.\n\n1.2 Employees may start any time between 8:30 AM and 10:30 AM if they complete the required\nhours.\n\n1.3 The probation period for new employees is six months."
+  },
+  {
+    "id": 1,
+    "page": 2,
+    "text": "2. Leave Policy\n\n2.1 Full-time employees receive 18 days of paid annual leave per calendar year. New hires accrue\nit at 1.5 days per month from their first day.\n\n2.2 Employees receive 10 days of paid sick leave per year. A medical certificate is required for\nabsences longer than two consecutive days.\n\n2.3 Up to 5 unused annual leave days may be carried forward to the next year.\n\n2.4 Annual leave of more than three days must be requested at least two weeks in advance."
+  },
+  {
+    "id": 2,
+    "page": 3,
+    "text": "3. Remote Work and Expenses\n\n3.1 After probation, employees may work remotely up to two days per week with manager approval.\n\n3.2 Expense claims must be submitted within 30 days of the purchase, with a receipt.\n\n3.3 The meal allowance during business travel is INR 800 per day."
+  },
+  {
+    "id": 3,
+    "page": 4,
+    "text": "4. Security and Exit\n\n4.1 Passwords must be at least 12 characters long, and multi-factor authentication is mandatory.\n\n4.2 A lost or stolen company device must be reported to the IT team within 4 hours.\n\n4.3 Confidential data must not be pasted into public AI tools.\n\n4.4 The notice period is 30 days during probation and 60 days after confirmation."
+  }
+]

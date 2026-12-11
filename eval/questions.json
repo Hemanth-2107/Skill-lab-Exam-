@@ -1,0 +1,92 @@
+[
+  {
+    "pdf": "name.pdf",
+    "question": "TODO: Replace with an answerable question 1.",
+    "answerable": true,
+    "expected_page": 1
+  },
+  {
+    "pdf": "name.pdf",
+    "question": "TODO: Replace with an answerable question 2.",
+    "answerable": true,
+    "expected_page": 1
+  },
+  {
+    "pdf": "name.pdf",
+    "question": "TODO: Replace with an answerable question 3.",
+    "answerable": true,
+    "expected_page": 1
+  },
+  {
+    "pdf": "name.pdf",
+    "question": "TODO: Replace with an answerable question 4.",
+    "answerable": true,
+    "expected_page": 1
+  },
+  {
+    "pdf": "name.pdf",
+    "question": "TODO: Replace with an answerable question 5.",
+    "answerable": true,
+    "expected_page": 1
+  },
+  {
+    "pdf": "name.pdf",
+    "question": "TODO: Replace with an answerable question 6.",
+    "answerable": true,
+    "expected_page": 1
+  },
+  {
+    "pdf": "name.pdf",
+    "question": "TODO: Replace with an answerable question 7.",
+    "answerable": true,
+    "expected_page": 1
+  },
+  {
+    "pdf": "name.pdf",
+    "question": "TODO: Replace with an answerable question 8.",
+    "answerable": true,
+    "expected_page": 1
+  },
+  {
+    "pdf": "name.pdf",
+    "question": "TODO: Replace with an answerable question 9.",
+    "answerable": true,
+    "expected_page": 1
+  },
+  {
+    "pdf": "name.pdf",
+    "question": "TODO: Replace with an answerable question 10.",
+    "answerable": true,
+    "expected_page": 1
+  },
+  {
+    "pdf": "name.pdf",
+    "question": "TODO: Replace with an out-of-scope question 1.",
+    "answerable": false,
+    "expected_page": null
+  },
+  {
+    "pdf": "name.pdf",
+    "question": "TODO: Replace with an out-of-scope question 2.",
+    "answerable": false,
+    "expected_page": null
+  },
+  {
+    "pdf": "name.pdf",
+    "question": "TODO: Replace with an out-of-scope question 3.",
+    "answerable": false,
+    "expected_page": null
+  },
+  {
+    "pdf": "name.pdf",
+    "question": "TODO: Replace with an out-of-scope question 4.",
+    "answerable": false,
+    "expected_page": null
+  },
+  {
+    "pdf": "name.pdf",
+    "question": "TODO: Replace with an out-of-scope question 5.",
+    "answerable": false,
+    "expected_page": null
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": 0,
+    "page": 1,
+    "text": "UNIT-5\nChapter-6\nModels and Methodologies"
+  },
+  {
+    "id": 1,
+    "page": 2,
+    "text": "Lifecycle Models\nUsed to represent a model that captures a set of system development \nactivities and how they are related.\nThe stages in a typical development lifecycle model for interaction design \nare:\n• Define the requirements.\n• Prepare some alterative designs, which meet the needs, and requirements \nthat have been identified previously.\n• Select a preferred solution.\n• Test and evaluate the design.\n• Iterate, if necessary. This option can be used either before or after the \nevaluation stage."
+  },
+  {
+    "id": 2,
+    "page": 3,
+    "text": "1. The Waterfall Lifecycle Model\n\nLinear model where each stage must be completed before the next \nstage can be started. For example, requirements analysis has to be \ncompleted before design can begin. However, iteration can occur at \neach stage. This lifecycle model is divided into five sequential stages, \nwhich may be described as follows:\n1. Requirements Analysis\n2. Design\n3. Code\n4. Test\n5. Maintenance"
+  },
+  {
+    "id": 3,
+    "page": 4,
+    "text": "Requirements\n\nDesign\n\nDevelopment\n\nTesting\n\nDeployment\n\nWaterfall\n\nModel\n\nMaintenance"
+  },
+  {
+    "id": 4,
+    "page": 5,
+    "text": "Drawbacks:\n• Requirements change over time, as businesses and the environment \nin which they operate change rapidly”; hence, it “does not make \nsense to freeze requirements for months or years, while the design \nand implementation are completed”\n• Although a limited iteration option is available in this model, the \nopportunity to constantly review and evaluate a proposed system \nwith users is not included."
+  },
+  {
+    "id": 5,
+    "page": 6,
+    "text": "2. The Spiral Lifecycle Model\n\n• Combines features of both Waterfall and Iterative models.\n• It is called spiral because the development process moves in loops (spirals) \n— each loop represents a phase of the software, and with every loop the \nproject gets closer to completion.\nCombines the waterfall model with an element called “risk analysis.” It is \ndivided into three major stages: \n(1) planning—to define the objectives, alternatives, and constraints\n(2) risk analysis—for each of the alternatives solutions risks are identified\n\nand analyzed; and if this information is not enough, then the prototyping \napproach will be adopted.\n(3) Engineering the solution."
+  },
+  {
+    "id": 6,
+    "page": 7,
+    "text": "1.Define\n\nproject goals\n\nand scope\n\n4.Assess\n\nprogress and\n\nadjust plans\n\n2.Identify\n\nand mitigate\n\nproject risks\n\n3.Develop and\n\ncode software\n\nincrementally"
+  },
+  {
+    "id": 7,
+    "page": 8,
+    "text": "Advantages:\n• This structured model is very useful as the customer can decide \nwhether any one phase has been completed to his/her satisfaction \nbefore the next phase can commence. \n• She/he may elect, if the risks are unacceptably high, to terminate the \nproject. \n• In addition, client evaluation can also be incorporated to check \nwhether or not the system is developing according to their needs.\n• This model is very useful for large and complex development \nprocesses."
+  },
+  {
+    "id": 8,
+    "page": 9,
+    "text": "• The regular feedback from the customer allows for any necessary changes \nto be acted upon immediately. It incorporates steps to identify and control \nrisks. \n• This model “explicitly encourages alternatives to be considered, and steps \nin which problems or potential problems are encountered to be re-\naddressed”. \nDrawback:\n• However, if not all aspects of risks are discovered in time, problems will \nsurely occur, thereby leading to the need to repeat the procedures from \nthe beginning and failure to meet the deadline for accomplishing the \nproject. User involvement is not clearly defined in this model."
+  },
+  {
+    "id": 9,
+    "page": 10,
+    "text": "3. Rapid Application Development (RAD)\n\n• Rapid Application Development (RAD) is a software development \nmodel that focuses on quick development, fast delivery, and active \nuser involvement.\n• It emphasizes prototyping instead of long planning and design phases.\n• Attempts to take a user-centered view and to minimize the risk \ncaused by requirements changing during the course of the project by \ncompleting the stages as rapidly as possible."
+  },
+  {
+    "id": 10,
+    "page": 11,
+    "text": "• Has five stages (namely project setup; JADworkshops; iterative design \nand build; engineer and test final prototype; and implementation \nreview), and each must be completed before the next stage can be \nstarted. \n• However, an iterative approach is incorporated, requiring the \ndeveloper to go “back to the original data to gather and check the \nrequirements” to determine whether or not it is supporting the user’s \ntasks."
+  },
+  {
+    "id": 11,
+    "page": 12,
+    "text": "RAD added two new key features to the previous development models:\n• Time boxing breaks down a large project into many smaller projects. \nThis will allow the designers to deliver the products incrementally and \nenhance flexibility in terms of the development techniques used and \nthe maintainability of the final system.\n• Joint application development (JAD) workshops between the users \nand developers are used to gain more information about any difficult \nissues that are faced and for decisions about system design to be \nmade."
+  },
+  {
+    "id": 12,
+    "page": 13,
+    "text": "4. Systems Development Lifecycle\n\n• Is a“project management technique that divides complex projects \ninto smaller, more easily managed segments or phases”."
+  },
+  {
+    "id": 13,
+    "page": 14,
+    "text": "This development lifecycle is divided into eight sequential stages (phases), with \neach needing to be completed before the next stage can be started:\n1. Initiation Phase\n\n2. Planning phase\n3. Design \n4. Development\n\n5. testing\n6. Implementation \n7. Project Evaluation\n\n8. Maintenance"
+  },
+  {
+    "id": 14,
+    "page": 15,
+    "text": "5. The Star Lifecycle Model\n\n• User-centered design process used mainly in HCI.\n• It focuses on continuous evaluation at every stage rather than \nfollowing a strict sequence like Waterfall.\n• Evaluation is at the center, and every other activity can start at any \ntime and return to evaluation.\n• This makes the model flexible, iterative, and strongly focused on user \nfeedback."
+  },
+  {
+    "id": 15,
+    "page": 16,
+    "text": "• This model is six steps: implementation, task/functional analysis, \nprototyping, requirements specification, conceptual/formal design, \nand evaluation. \n• This model incorporates two different modes of activity: the analytic \nmode and the synthetic mode. The former is described by concepts \nsuch as top-down, organizing, and working from the system view \ntoward the user’s view, while the latter is described by concepts such \nas bottom-up, free thinking, creative, and working from the user’s \nview toward the systems view."
+  },
+  {
+    "id": 16,
+    "page": 17,
+    "text": "UNIT-5\nChapter-7\nNew Participative Methodology\nfor Sustainable Design (NPMSD)"
+  },
+  {
+    "id": 17,
+    "page": 18,
+    "text": "The major stages and steps of the New Participative Methodology for \nSustainable Design are presented in Fig. 7.2. shows the issues, tools, \nand techniques for the activities need to be carried out by the designer \nwhen developing a sustainable design.\nUsability Evaluation (SA0): this stage is essential, as before proceeding \nto another stage, it is necessary to evaluate the outcomes of the \nprevious stage; this is known as “formative evaluation”.\n• Usability Evaluation—Measurement (SE0.1): this step is an ongoing \nevaluation of the new device to ensure that it will achieve its \nintended purpose(s)."
+  },
+  {
+    "id": 18,
+    "page": 19,
+    "text": "Planning (SA2)\n\n(User Participation (3)) + CMS\n\nAnalysis (SA3)\n\n(User Participation (2))\n\nAnalysis - Task Analytis (SE3.1)\n\n1\n\n(User Participation (2))\n\nDesign (SA4)\n\n(User Participation (3)) + CMS\n\nUsability Goals (SE4.1)\n\n(User Participation (3))\n\nHC1(SE4.2)\n\n(User Participation (3))\n\nDesig- Sustainable (SE4.3)\n\n(User Parricipation (3))\n\n个\n\nDesign-Navigation (SE4.4)\n\n(User Participation (3))\n\nParticipation (SA7) rate from: is from 0 to 3. Zero represents no participation while 3 indicatas maxrimmm\n\nparticipation. Ratings of 1 and 2 aro mininmm and moderato participation respectively. Tho ratings are based on\n\n(   se eea\n\nIteration (SAS) This occun betwean each Stage and Step\n\n(User Participation (3))\n\nig. 7.2 New participative methodologyfor sustainable design—prepared by Tomayess Issa\n\nFi\n\nImplementation (SA5)\n\nUsability\n\n(User Participation (2)) + CMS\n\nEvaluation (SA0)\n\n(User Participation (3)) + CMS\n\n_↑\n\nImplemeutation-Comstraction (SE5.1)\n\n(User Participation (1))\n\n↑_-_\n\n↑"
+  },
+  {
+    "id": 19,
+    "page": 19,
+    "text": "Implementation (SA5)\nUsability\n(User Participation (2)) + CMS\nEvaluation (SA0)\n(User Participation (3)) + CMS\n_↑\nImplemeutation-Comstraction (SE5.1)\n(User Participation (1))\n↑_-_\n↑\n\nImplemantation -Traiming Users (SE5.2)\n\n(User Participation (2))\n\n(t) m-\n\nImplemantation-Promotion (SE5.3)\n\n(User Participation (2))\n\n(User Participation (2))\n\nFunctionality\n\nMaintenance (SA6)\n\nTesting (SA1)\n\n(User Participation (2)) + CMS\n\n(User Participation (3)) + CMS\n\nMaintenance –Project Ravisw (SE6.1)\n\n(User Participation (3))\n\nDesign-Prototyping (SE4.5)\n\n(User Participation (3))"
+  },
+  {
+    "id": 20,
+    "page": 20,
+    "text": "• Functionality Testing (SA1): this stage is also essential to the new \nmethodology (with the usability evaluation) as it tests the results \nfrom the previous stage before moving to another stage. Expert-\nbased and user-based evaluations will test the new device to ensure \nthat it functions effectively from the technical perspective.\n• Planning (SA2): this stage allows designers and users to address \nvarious project scoping issues: (1) the requirements for developing a \nnew device, (2) the nature of the product and the buyers, (3) the \nfirm’s competitors. In addition, this stage involves developing a \ndetailed schedule of activities required in order to carry out the \ndevelopment of the new devices in an efficient and effective manner."
+  },
+  {
+    "id": 21,
+    "page": 21,
+    "text": "Analysis (SA3): in this stage, users, analysts, and designers expand their \nfindings in enough detail to indicate exactly what will and will not be built \ninto the device design and to add, improve, and correct the initial device \nrequirements if they are not meeting the users’ needs and wishes.\n• Analysis—Task Analysis (SE3.1): this step will define the purpose of \ndeveloping the device, the type of users, the type of work users will match \nwith the device users’ goals, and their activities.\nDesign (SA4): the design stage will utilize the requirement specifications \nfrom the previous stage to determine: (1) what the device is; (2) how the \ndevice will work; (3) user involvement in decision making; (4) future users; \n(5) usability requirements. \n•"
+  },
+  {
+    "id": 22,
+    "page": 22,
+    "text": "• Design—Usability Goals (SE4.1): this step will allow users (end-users and \nclient–customer users), analysts, and designers (internal and external) to \nconfirm that the device design is efficient, effective, safe, useful, easy to \nlearn, easy to remember, easy to use and to evaluate, practical, and visible, \nand that it provides job satisfaction.\n• Design—HCI (SE4.2): this step will allow users (end-users and client–\ncustomer users), analysts, and designers (internal and external) to identify \nthat the device design is practical. There are many specific issues that need \nto be taken into consideration when designing a device, such as text style, \nfonts, layout, graphics, and color.\n• Design—Sustainable (SE4.3): this step will allow designers to consider the \nfactors necessary for developing new smart technology and portable \ndevices comprising sustainability factors."
+  },
+  {
+    "id": 23,
+    "page": 23,
+    "text": "• Design—Navigation (SE4.4): this step will define the specific \nnavigation paths through the device among the entities to establish \nthe communication between the interface and navigation in the \nhypermedia application.\n• Design—Prototyping (SE4.5): this step is essential in the device \ndesign process as it allows users and management to interact with a \nprototype, to suggest changes, and to gain some experience in using \nit. This step allows the management to reduce costs and increase final \nquality through early testing."
+  },
+  {
+    "id": 24,
+    "page": 24,
+    "text": "Implementation (SA5): this stage involves the technical implementation of \nthe device design. It allows users to use the new product and to check \nwhether it meets their requirements.\n• Implementation—Construction (SE5.1): this step involves the technical \nimplementation of the new smart technology and portable device design.\n• Implementation—Training Users (SE5.2): this step will give the necessary \ntraining to users of the new smart technology.\n• Implementation—Promotion (SE5.3): this step will use various \ncommunication tools such as press releases, link building and banner ad \ncampaigns, paid search engines, directory listing campaigns, and traditional \nmarketing methods (e.g., newspapers, radio, and TV) and digital marketing \nmethods (i.e., Internet and social networking, i.e., Facebook, Twitter, \nInstagram, and Snapchat) to promote the new smart technology."
+  },
+  {
+    "id": 25,
+    "page": 25,
+    "text": "Maintenance (SA6): this stage involves ongoing maintenance of the \ndevice.\n• Maintenance—Project Review (SE6.1): this step ensures that the \ndevice is working toward achieving the project goals. This means that, \nafter the device becomes “alive”, the designers need to check the \ndevice after one week to determine whether the device construction \nand structure are working according to the users’ needs and \nrequirements. One example of a tool that can be used for the project \nreview is a checklist for the goals and objectives, usability, and \ntechnical requirements."
+  },
+  {
+    "id": 26,
+    "page": 26,
+    "text": "• User Participation (SA7): this aspect is a very important concept in \nthe methodology, as the main purpose is to allow prospective users to \nparticipate in the device development process in order to identify and \nproblems and suggest alternative solutions and to become familiar \nwith the device before it is released. For each stage, there is a rating \n(from 0 to 3), which indicates the extent of user participation in the \ndevelopment process.\n• Iteration (SA8): this occurs between each stage and step in the \nNPMSD to check that the device does indeed meet users’ \nrequirements and company objectives before moving to the next \nstage."
+  },
+  {
+    "id": 27,
+    "page": 27,
+    "text": "UNIT-5\nChapter-8\nInnovative Technologies: \nApplications in the Present and\n\nconsiderations for the Future"
+  },
+  {
+    "id": 28,
+    "page": 28,
+    "text": "• Information and communication technologies (ICTs) have become \ncentral to today’s information-driven society."
+  },
+  {
+    "id": 29,
+    "page": 29,
+    "text": "Social Networks in the Information Age\nSocial networks have undergone significant development and are attracting \nan increasing number of users.\nImplications for Business\n• Within online social networks, there are members who are considered to \nbe “influencers.” These members can be very valuable for businesses due \nto their word-of mouth power and their status as role models.\n• Internet users are sometimes called “digital evangelists” due to their \ninfluential role in social networks, which can cause a product to either \nsucceed or fail.\n• The important role that social networks play in event promotion is very \nevident. Organizers can use social networks as vehicles of information."
+  },
+  {
+    "id": 30,
+    "page": 30,
+    "text": "Social Networks in the Education Sector\nSocial Networks Main Challenges\n• Privacy and anonymity \n• Dissemination of misinformation and disinformation."
+  },
+  {
+    "id": 31,
+    "page": 31,
+    "text": "AI and the Barrier Between Human and\nMachines\nThe Issues and Ethics of AI\n• Despite abundant evidence of the value of AI to several areas of \nsociety, there is a constant dichotomy that is present in all sectors, \nwhich is human vs. machines.\n• There is still fear that AI will replace humans, despite current opinions \nthat it will assist, not replace them. since AI has the capacity to \ncomplete some tasks with more consistency, speed, and \nreproducibility than human beings."
+  },
+  {
+    "id": 32,
+    "page": 32,
+    "text": "XR and the Boundaries Between Realities\n“Encapsulating augmented reality (AR), virtual reality (VR), and mixed \nreality (MR)”\nXR in Healthcare\nThe Business Affordances of XR\nThe Challenges of Bridging Realities"
+  },
+  {
+    "id": 33,
+    "page": 33,
+    "text": "Reflecting About the Future of ICTs\nDigital Divide\n• Refers to the gap between people who have access to modern information and \ncommunication technologies (ICT)—such as computers, smartphones, and high-speed \ninternet—and those who do not.\nIt highlights inequality in access to technology based on:\n• Income\n• Education\n• Geography (urban vs rural)\n• Gender\n• Infrastructure\n• Age\nPeople who lack access are at a disadvantage in education, employment, healthcare, \ncommunication, and online services."
+  },
+  {
+    "id": 34,
+    "page": 34,
+    "text": "The digital divide has three levels: \n• Access divide: Level one pertains to Internet access itself; \nEx: Urban homes have high-speed Wi-Fi, but many rural villages still \nlack stable internet or computers.\n• Usage divide: Level two refers to the disparities that emerge from the \nindividuals’ own motivations, the skills that they have, and the \npurpose(s) for which they use the Internet.\nEx: Even if access exists, people differ in how they use technology—due \nto lack of skills, training, or confidence.\n• ."
+  },
+  {
+    "id": 35,
+    "page": 35,
+    "text": "• Impact/Outcome divide: Level three concerns the disparities related to the \nvarious social, economic, personal, political benefits that the individuals \ncan obtain when accessing the Internet.\n\n• It is essential that ICT infrastructures be developed or improved, \nparticularly in poorly served areas where access is very restricted.\n• Apart from being accessible, the Internet needs to be efficient, quick, and \nreliable. \n• In addition, individuals’ literacy, numeracy, and digital skills need to be \nimproved, with a particular consideration for marginalized populations, \nsenior citizens, women, and individuals with disabilities."
+  }
+]
